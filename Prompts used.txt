@@ -1,0 +1,11 @@
+Prompts used:
+1. Here is the task to be done
+To create an e-commerce website
+tech stack: python, python framework, database: mongoDB
+include all basic functionalities like authentication like other e-commerce website has
+Also give the artifacts to be delivered as shown in the picture
+Give the codes using the tech stack given
+Also include simple ui for the same
+
+2.
+Design a technical architecture documentation e-commerce website using a Python framework (Flask/Django) and MongoDB and simple UI based on the codes above
